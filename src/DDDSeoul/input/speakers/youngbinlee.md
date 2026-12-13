@@ -14,4 +14,4 @@ IsKeynote: true
 
 코드를 쓸일 없던 자동차 엔지니어링 연구소 팀장이 VS Code와 GitHub Copilot으로 팀 AI 비서 'Sean'을 만들어 10개월째 함께 일하고 있습니다. 새 서버 없이 instructions, prompts, skills와 SharePoint 동기화 폴더만으로 팀 전원이 쓰는 비서를 만든 과정을 나눕니다. 옆 팀에 같은 비서를 만들어 주려다 실패하며 배운 것과, 도구가 계속 바뀌는 시대에 오래 남는 것이 무엇인지도 이야기합니다.
 
-<p class="session-schedule-note">09:30–10:10 · 오프닝 키노트 1 · <a href="/#schedule">전체 시간표</a></p>
+<p class="session-schedule-note">09:30–10:10 · 오프닝 키노트 1 · <a href="https://github.com/dddseoul/dddseoul.github.io/blob/main/slides/key01.pdf" target="_blank" rel="noopener">발표 자료 (PDF)</a> · <a href="/#schedule">전체 시간표</a></p>

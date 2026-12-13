@@ -27,4 +27,4 @@ SpeakerPhoto: /images/speakers/jeayoungjeon.jpg
 
 개인 공부의 기록이 GitHub 포트폴리오가 되어 커리어에 도움이 된 이야기도 나눕니다. 중급 난이도이지만, AI와 쿠버네티스를 처음 접하시는 분도 편하게 들으실 수 있도록 쉽게 풀어서 소개합니다.
 
-<p class="session-schedule-note">17:10–17:50 · Track A (제주) · <a href="/#schedule">전체 시간표</a></p>
+<p class="session-schedule-note">17:10–17:50 · Track A (제주) · <a href="https://github.com/dddseoul/dddseoul.github.io/blob/main/slides/tra07.pdf" target="_blank" rel="noopener">발표 자료 (PDF)</a> · <a href="/#schedule">전체 시간표</a></p>

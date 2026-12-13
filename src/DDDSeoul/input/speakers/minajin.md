@@ -23,4 +23,4 @@ Megazone Cloud - ABS Technical Consulting 매니저
 
 신나게 만들고, 꼼꼼하게 검증하는 GitHub Copilot 활용 꿀팁과 비개발자의 좌충우돌 검증방법! 함께 나눠보고자 합니다!!
 
-<p class="session-schedule-note">12:10–12:50 · Track B (동해/독도) · <a href="/#schedule">전체 시간표</a></p>
+<p class="session-schedule-note">12:10–12:50 · Track B (동해/독도) · <a href="https://github.com/dddseoul/dddseoul.github.io/blob/main/slides/trb02.pdf" target="_blank" rel="noopener">발표 자료 (PDF)</a> · <a href="/#schedule">전체 시간표</a></p>
