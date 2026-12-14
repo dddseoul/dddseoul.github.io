@@ -17,4 +17,4 @@ Agent 서비스 품질을 프로덕션 수준으로 끌어올리려면 체계적
 
 본 세션은 Microsoft Justin Yoo 님의 [Interview Coach](https://aka.ms/mafinterviewcoach/blog) 예제를 출발점 삼아, 실무 관점에서 에이전트 메모리 구조를 확장해보는 과정을 다룹니다. 장단기 메모리 유형과 생애주기 관리 등 Agent Memory 설계 일반론을 먼저 짚어본 뒤, Interview Coach 프로젝트의 메모리를 MongoDB로 직접 구현해봅니다. 나아가 MongoDB for VS Code 확장에 내장된 MongoDB MCP를 활용해 DB를 실시간으로 탐색하는 흐름까지 살펴봅니다.
 
-<p class="session-schedule-note">11:20–12:00 · Track A (제주) · <a href="/#schedule">전체 시간표</a></p>
+<p class="session-schedule-note">11:20–12:00 · Track A (제주) · <a href="http://mdb.link/ddd-seoul-26" target="_blank" rel="noopener">발표 자료</a> · <a href="/#schedule">전체 시간표</a></p>

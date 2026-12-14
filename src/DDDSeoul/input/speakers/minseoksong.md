@@ -27,4 +27,4 @@ AI 에이전트는 요청을 이해하고 계획을 세우는 데 뛰어납니�
 
 이 세션을 통해 두 역할을 분리하고 결합하는 실용적인 설계 방법을 함께 살펴봅니다.
 
-<p class="session-schedule-note">15:30–16:10 · Track A (제주) · <a href="/#schedule">전체 시간표</a></p>
+<p class="session-schedule-note">15:30–16:10 · Track A (제주) · <a href="https://github.com/dddseoul/dddseoul.github.io/blob/main/slides/tra05.pdf" target="_blank" rel="noopener">발표 자료 (PDF)</a> · <a href="/#schedule">전체 시간표</a></p>
